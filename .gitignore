@@ -1,0 +1,9 @@
+.pyc
+venv/
+.log
+__pycache__/
+*.swp
+.idea/
+.token
+.env
+test.py
